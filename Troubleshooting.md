@@ -1,3 +1,13 @@
+## Install error at 3%
+
+If the installer fails at 3%, it's because of [a security feature](https://askubuntu.com/questions/146160/what-is-the-ptrace-scope-workaround-for-wine-programs-and-are-there-any-risks) included in Ubuntu 10.10 and later (and possibly other distributions). To make a permanent exception for the Creative Cloud script, run this:
+```
+sudo apt-get install libcap2-bin
+sudo setcap cap_sys_ptrace=eip ~/.PlayOnLinux/wine/linux-x86/2.17-staging/bin/wineserver
+sudo setcap cap_sys_ptrace=eip ~/.PlayOnLinux/wine/linux-x86/2.17-staging/bin/wine-preloader
+```
+This will keep the security feature enabled for everything except the specific Wine version used by the Creative Cloud script. If you run the installer again, it should now work. Thanks to @officermeraz for [pointing this out](https://github.com/corbindavenport/creative-cloud-linux/issues/7).
+
 ## Keyring error
 
 You may see this error in the log while running the installer on Ubuntu 64-bit:

@@ -8,6 +8,10 @@ sudo setcap cap_sys_ptrace=eip ~/.PlayOnLinux/wine/linux-x86/2.17-staging/bin/wi
 ```
 This will keep the security feature enabled for everything except the specific Wine version used by the Creative Cloud script. If you run the installer again, it should now work. Thanks to @officermeraz for [pointing this out](https://github.com/corbindavenport/creative-cloud-linux/issues/7).
 
+## Video memory size warnings
+
+If you get warnings from Photoshop or other applications about video memory, open PlayOnLinux and go to Configure > Display > Video memory size.
+
 ## Photoshop graphics bugs
 
 If Photoshop has graphical errors (ghosting, not displaying properly, etc), there's a setting you can try.

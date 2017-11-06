@@ -8,6 +8,14 @@ sudo setcap cap_sys_ptrace=eip ~/.PlayOnLinux/wine/linux-x86/2.17-staging/bin/wi
 ```
 This will keep the security feature enabled for everything except the specific Wine version used by the Creative Cloud script. If you run the installer again, it should now work. Thanks to @officermeraz for [pointing this out](https://github.com/corbindavenport/creative-cloud-linux/issues/7).
 
+## Photoshop graphics bugs
+
+If Photoshop has graphical errors (ghosting, not displaying properly, etc), there's a setting you can try.
+
+![](https://i.imgur.com/Y2pF7Q5.png)
+
+In the Photoshop preferences, go to Performance > Graphics Processor Settings > Uncheck the "Use Graphics Processor."
+
 ## Keyring error
 
 You may see this error in the log while running the installer on Ubuntu 64-bit:

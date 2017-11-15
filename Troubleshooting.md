@@ -20,6 +20,14 @@ pacman -S lib32-gnutls
 ````
 Thanks to @AtzeDeVries for [figuring this out](https://github.com/corbindavenport/creative-cloud-linux/issues/16).
 
+### Error in POL_Wine
+
+If you get an error message that says 'Error in POL_Wine,' it probably means the local Wine installation used by the script has become damaged or corrupted. This is easy to fix. First, open PlayOnLinux and go to Tools > Manage Wine versions.
+
+![](https://i.imgur.com/m5PdCx5.png)
+
+On the 'Wine versions (x86) tab, click on '2.17-staging' on the right side, and click the < button. This will delete that version of Wine from your system. When you run the Creative Cloud script again, it will download a fresh copy of that version.
+
 ### Keyring error (Ubuntu)
 
 You may see this error in the log while running the installer on Ubuntu 64-bit:

@@ -1,5 +1,7 @@
 Welcome to the Troubleshooting page! This contains a list of fixes and workarounds for the Creative Cloud script. If nothing on this page helps, please [file a bug](https://github.com/corbindavenport/creative-cloud-linux/issues/new).
 
+**NOTE:** This page needs to be reworked for version 2.0 of the script. Most of these errors probably don't happen anymore.
+
 # Install errors
 
 ### Install error at 3% (Ubuntu)

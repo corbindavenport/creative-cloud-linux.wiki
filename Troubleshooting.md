@@ -4,6 +4,18 @@ Welcome to the Troubleshooting page! This contains a list of fixes and workaroun
 
 # Install errors
 
+### Keyring error/Crash at 20% (Ubuntu)
+
+You may see this error in the log while running the installer on Ubuntu 64-bit:
+```
+couldn't load module: /usr/lib/i386-linux-gnu/pkcs11/gnome-keyring-pkcs11.so
+```
+If so, open a Terminal and run this command:
+```
+sudo apt-get install libp11-kit-gnome-keyring:i386
+```
+Then try running the installer again.
+
 ### Install error at 3% (Ubuntu)
 
 If the installer fails at 2-3%, it's because of [a security feature](https://askubuntu.com/questions/146160/what-is-the-ptrace-scope-workaround-for-wine-programs-and-are-there-any-risks) included in Ubuntu 10.10 and later (and possibly other distributions). To make a permanent exception for the Creative Cloud script, run this:
@@ -29,18 +41,6 @@ If you get an error message that says 'Error in POL_Wine,' it probably means the
 ![](https://i.imgur.com/m5PdCx5.png)
 
 On the 'Wine versions (x86) tab, click on '2.17-staging' on the right side, and click the < button. This will delete that version of Wine from your system. When you run the Creative Cloud script again, it will download a fresh copy of that version.
-
-### Keyring error (Ubuntu)
-
-You may see this error in the log while running the installer on Ubuntu 64-bit:
-```
-couldn't load module: /usr/lib/i386-linux-gnu/pkcs11/gnome-keyring-pkcs11.so
-```
-If so, open a Terminal and run this command:
-```
-sudo apt-get install libp11-kit-gnome-keyring:i386
-```
-Then try running the installer again.
 
 ### Libdev error (Ubuntu)
 
